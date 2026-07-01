@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6u0036/v1
+canonical_location: https://kanripo.org/bkk/KR6u0036/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 齋法清淨經
+  identifiers:
+    alt_id:
+    - T85n2900
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2900.xml
+    old_id: T85n2900
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0036_000.yaml, hash: 'sha256:4458ad719676e6c614f2fe22efb900bd6d0e3fb0c0826d76f5d86b3f8daf8556'}
+  - {seq: 1, filename: KR6u0036_001.yaml, hash: 'sha256:0f9da0eb264915ba31703ecd7a2963dc7941c7bbf630aa959a6c72bc6404430f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6u0036_001.markers.yaml, hash: 'sha256:c8a38c79edbc5fc1a70a2cfcdd0ca586852a17ea1331f7f4949021e13be70f75'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0036_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 809
+  label: 佛說齋法清淨經
+  type: juan
+  level: 1
+hash: sha256:0712eabe3d25421eb365f49fba1bc771f9f880342612b884893493d8419b1460
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T

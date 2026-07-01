@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6u0036/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 齋法清淨經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2900.xml
+    old_id: T85n2900
+hash: sha256:4458ad719676e6c614f2fe22efb900bd6d0e3fb0c0826d76f5d86b3f8daf8556
