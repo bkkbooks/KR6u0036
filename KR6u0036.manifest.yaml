@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6u0036_000.yaml, hash: 'sha256:4458ad719676e6c614f2fe22efb900bd6d0e3fb0c0826d76f5d86b3f8daf8556'}
-  - {seq: 1, filename: KR6u0036_001.yaml, hash: 'sha256:0f9da0eb264915ba31703ecd7a2963dc7941c7bbf630aa959a6c72bc6404430f'}
+  - {seq: 1, filename: KR6u0036_001.yaml, hash: 'sha256:f0263cc1e9d95a1ec30db25e043175735fa22fe8f21c1a98b85686cfad434faf'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0036_001.markers.yaml, hash: 'sha256:c8a38c79edbc5fc1a70a2cfcdd0ca586852a17ea1331f7f4949021e13be70f75'}
+  - {seq: 0, role: markers, filename: assets/KR6u0036_000.markers.yaml, hash: 'sha256:2138913ff90898d03cd8a21eee72b680cb282c9b3a38e5693238602af32a0090'}
+  - {seq: 1, role: markers, filename: assets/KR6u0036_001.markers.yaml, hash: 'sha256:782772d58c991e5d13decf380dd1fd1f0e7f26a742d5f40b352bdbffe86208da'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 佛說齋法清淨經
   type: juan
   level: 1
-hash: sha256:0712eabe3d25421eb365f49fba1bc771f9f880342612b884893493d8419b1460
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cdbe4e955e4aabda2c6a380f560f5c0c3a69e3f1194c74b1927758ee30e38a6b
 editions:
 - short: T
